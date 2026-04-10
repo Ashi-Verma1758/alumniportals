@@ -1,0 +1,6 @@
+/.agent
+/.next
+/.switchboard
+/.vscode
+# vercel
+.vercel
